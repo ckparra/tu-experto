@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+@import "tailwindcss";
+
+@theme {
+  /* Tus colores corporativos reales */
+  --color-azul-experto: #0D3B66;
+  --color-verde-experto: #2BA18E;
+  --color-gris-claro: #E6E8EB;
+  --color-gris-oscuro: #6B6F76;
+
+  /* Registramos Raleway dentro del sistema de Tailwind */
+  --font-sans: "Raleway", sans-serif;
+}
+
+body {
+    background-color: #F3F4F6;
+}
